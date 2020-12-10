@@ -20,6 +20,18 @@ ensure
 end
 ```
 
+```
+# client_sctp.rb
+begin
+  socket = SCTP::Socket.new
+  struct = socket.connect(:port => port, :addresses => ['10.0.4.5', '10.0.5.5'])
+
+  socket.send(:message => "Hello, World!")
+  socket.send(:message => "Hello again!", :association_id => struct.association_id)
+ensure
+  socket.close
+end
+```
 
 ## Articles of Note
 

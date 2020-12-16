@@ -11,3 +11,19 @@ https://grothoff.org/christian/teaching/2012/2097/sctp.pdf
 ## Ubuntu
 
 `sudo apt-get install libsctp-dev lksctp-tools`
+
+## RHEL/CentOS/Fedora
+
+Install necessary bits:
+```
+dnf install lksctp-tools
+dnf install kernel-modules-extra
+```
+
+Update modprobe config files:
+```
+sed -e '/blacklist sctp/s/^b/#b/g' -i /etc/modprobe.d/sctp-blacklist.conf
+sed -e '/blacklist sctp/s/^b/#b/g' -i /etc/modprobe.d/sctp_diag-blacklist.conf
+```
+
+Then restart.

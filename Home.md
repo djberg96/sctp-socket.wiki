@@ -26,4 +26,4 @@ sed -e '/blacklist sctp/s/^b/#b/g' -i /etc/modprobe.d/sctp-blacklist.conf
 sed -e '/blacklist sctp/s/^b/#b/g' -i /etc/modprobe.d/sctp_diag-blacklist.conf
 ```
 
-Then restart.
+Then `sudo systemctl restart systemd-modules-load.service` (or reboot).

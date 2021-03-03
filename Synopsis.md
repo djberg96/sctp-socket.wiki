@@ -19,7 +19,7 @@ ensure
 end
 ```
 
-```
+```ruby
 # client_sctp.rb
 require 'sctp/socket'
 begin

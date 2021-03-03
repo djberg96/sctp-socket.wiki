@@ -1,4 +1,4 @@
-```
+```ruby
 # sctp_server.rb
 require 'sctp/socket'
 

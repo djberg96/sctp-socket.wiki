@@ -12,6 +12,10 @@ https://grothoff.org/christian/teaching/2012/2097/sctp.pdf
 
 `sudo apt-get install libsctp-dev lksctp-tools`
 
+## SUSE
+
+`sudo zypper install lksctp-tools-devel`
+
 ## RHEL/CentOS/Fedora
 
 Install necessary bits:

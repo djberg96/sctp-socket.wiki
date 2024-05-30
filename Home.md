@@ -12,6 +12,8 @@ https://grothoff.org/christian/teaching/2012/2097/sctp.pdf
 
 `sudo apt-get install libsctp-dev lksctp-tools`
 
+Add 'dummy' to `/etc/modules` for local testing.
+
 ## SUSE
 
 `sudo zypper install lksctp-tools-devel`

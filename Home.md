@@ -33,3 +33,18 @@ sed -e '/blacklist sctp/s/^b/#b/g' -i /etc/modprobe.d/sctp_diag-blacklist.conf
 ```
 
 Then `sudo systemctl restart systemd-modules-load.service` (or reboot).
+
+## Testing
+
+On Ubuntu or SUSE you can run the following commands to setup some dummy interfaces for testing purposes:
+
+```
+# sudo ip link add dummy1 type dummy
+# sudo ip link add dummy2 type dummy
+#
+# sudo ip addr add 1.1.1.1/24 dev dummy1
+# sudo ip addr add 1.1.1.2/24 dev dummy2
+#
+# sudo ip link set dummy1 up
+# sudo ip link set dummy2 up
+```

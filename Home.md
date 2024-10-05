@@ -47,4 +47,6 @@ sudo ip addr add 1.1.1.2/24 dev dummy2
 
 sudo ip link set dummy1 up
 sudo ip link set dummy2 up
+
+ip link show
 ```

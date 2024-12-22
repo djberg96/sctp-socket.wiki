@@ -22,7 +22,7 @@ Add 'dummy' to `/etc/modules` for local testing.
 
 Install necessary bits:
 ```
-dnf install lksctp-tools
+dnf install lksctp-tools-devel
 dnf install kernel-modules-extra
 ```
 

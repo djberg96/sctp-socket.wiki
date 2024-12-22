@@ -36,7 +36,7 @@ Then `sudo systemctl restart systemd-modules-load.service` (or reboot).
 
 ## Testing
 
-On Ubuntu or SUSE you can run the following commands to setup some dummy interfaces for testing purposes:
+On most flavors of Linux you can run the following commands to setup some dummy interfaces for testing purposes:
 
 ```
 sudo ip link add dummy1 type dummy

@@ -50,3 +50,4 @@ sudo ip link set dummy2 up
 
 ip link show
 ```
+I've also added a rake task that will do this for you.

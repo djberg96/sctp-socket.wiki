@@ -29,7 +29,7 @@ dnf install kernel-modules-extra
 Update modprobe config files:
 ```
 sed -e '/blacklist sctp/s/^b/#b/g' -i /etc/modprobe.d/sctp-blacklist.conf
-sed -e '/blacklist sctp/s/^b/#b/g' -i /etc/modprobe.d/sctp_diag-blacklist.conf
+sed -e '/blacklist sctp/s/^b/#b/g' -i /etc/modprobe.d/sctp_diag-blacklist.conf # May not exist, just ignore.
 ```
 
 Then `sudo systemctl restart systemd-modules-load.service` (or reboot).

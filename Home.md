@@ -8,7 +8,7 @@ https://docs.oracle.com/cd/E19120-01/open.solaris/817-4415/sockets-19/index.html
 
 https://grothoff.org/christian/teaching/2012/2097/sctp.pdf
 
-## Ubuntu
+## Ubuntu/Debian
 
 `apt-get install libsctp-dev lksctp-tools`
 

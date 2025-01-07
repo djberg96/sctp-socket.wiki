@@ -35,6 +35,10 @@ sed -e '/blacklist sctp/s/^b/#b/g' -i /etc/modprobe.d/sctp_diag-blacklist.conf
 
 Then `sudo systemctl restart systemd-modules-load.service` (or reboot).
 
+## FreeBSD
+
+`pkg install sctplib`
+
 ## Testing
 
 On most flavors of Linux you can run the following commands to setup some dummy interfaces for testing purposes:

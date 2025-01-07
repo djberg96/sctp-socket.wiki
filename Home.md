@@ -10,13 +10,13 @@ https://grothoff.org/christian/teaching/2012/2097/sctp.pdf
 
 ## Ubuntu
 
-`sudo apt-get install libsctp-dev lksctp-tools`
+`apt-get install libsctp-dev lksctp-tools`
 
 Add 'dummy' to `/etc/modules` for local testing.
 
 ## SUSE
 
-`sudo zypper install lksctp-tools-devel`
+`zypper install lksctp-tools-devel`
 
 ## RHEL/CentOS/Fedora
 
@@ -44,14 +44,14 @@ Then `sudo systemctl restart systemd-modules-load.service` (or reboot).
 On most flavors of Linux you can run the following commands to setup some dummy interfaces for testing purposes:
 
 ```
-sudo ip link add dummy1 type dummy
-sudo ip link add dummy2 type dummy
+ip link add dummy1 type dummy
+ip link add dummy2 type dummy
 
-sudo ip addr add 1.1.1.1/24 dev dummy1
-sudo ip addr add 1.1.1.2/24 dev dummy2
+ip addr add 1.1.1.1/24 dev dummy1
+ip addr add 1.1.1.2/24 dev dummy2
 
-sudo ip link set dummy1 up
-sudo ip link set dummy2 up
+ip link set dummy1 up
+ip link set dummy2 up
 
 ip link show
 ```

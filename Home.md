@@ -39,9 +39,13 @@ Then `sudo systemctl restart systemd-modules-load.service` (or reboot).
 
 `pkg install sctplib`
 
-You must also add support for SCTP. You can add it to the rc.conf file or the loader.conf file.
+You must also add support for SCTP.
 
-`sudo sysrc dld_list+=sctp` or add `sctp_load="YES"` to the `/boot/loader.conf` file.
+`sudo sysrc dld_list+=sctp`
+
+OR
+
+add `sctp_load="YES"` to the `/boot/loader.conf` file.
 
 ## Testing
 

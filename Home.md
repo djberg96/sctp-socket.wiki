@@ -47,6 +47,10 @@ OR
 
 add `sctp_load="YES"` to the `/boot/loader.conf` file.
 
+OR
+
+`kldload sctp` for current session, but will not survive reboot
+
 ## Testing
 
 On most flavors of Linux you can run the following commands to setup some dummy interfaces for testing purposes:

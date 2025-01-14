@@ -69,4 +69,12 @@ ip link show
 ```
 I've also added a rake task that will do this for you.
 
-TODO: Figure out the equivalent for BSD.
+On BSD flavors you can do something like this:
+
+```
+ifconfig lo1 create
+ifconfig lo1 1.1.1.1/24 up
+ifconfig lo2 create
+ifconfig lo2 1.1.1.2/24 up
+ifconfig -a
+```

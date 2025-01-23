@@ -10,7 +10,7 @@ https://grothoff.org/christian/teaching/2012/2097/sctp.pdf
 
 ## Docs
 
-https://www.rfc-editor.org/rfc/rfc6458#section-8.1.4
+https://www.rfc-editor.org/rfc/rfc6458
 
 ## Ubuntu/Debian
 

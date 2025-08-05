@@ -24,7 +24,7 @@ end
 require 'sctp/socket'
 begin
   socket = SCTP::Socket.new
-  struct = socket.connect(:port => port, :addresses => ['10.0.4.5', '10.0.5.5'])
+  struct = socket.connectx(:port => port, :addresses => ['10.0.4.5', '10.0.5.5'])
 
   socket.send(:message => "Hello, World!")
   socket.send(:message => "Hello again!", :association_id => struct.association_id)

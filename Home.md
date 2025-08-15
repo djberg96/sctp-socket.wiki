@@ -39,6 +39,14 @@ sed -e '/blacklist sctp/s/^b/#b/g' -i /etc/modprobe.d/sctp_diag-blacklist.conf
 
 Then `sudo systemctl restart systemd-modules-load.service` (or reboot).
 
+### Enable Auth Support
+
+Run `sudo sysctl -w net.sctp.auth_enable=1`
+
+or
+
+Add `net.sctp.auth_enable = 1` to your sysctl.conf file.
+
 ## FreeBSD
 
 `pkg install sctplib`

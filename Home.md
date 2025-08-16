@@ -16,6 +16,10 @@ https://www.rfc-editor.org/rfc/rfc6458
 
 `apt-get install libsctp-dev lksctp-tools`
 
+You may also need:
+
+`modprobe sctp`
+
 Add 'dummy' to `/etc/modules` for local testing.
 
 ## SUSE
